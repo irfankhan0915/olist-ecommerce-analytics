@@ -1,0 +1,10 @@
+# raw data is large - download from Kaggle (see data/README.md)
+data/*.csv
+# python / jupyter
+.ipynb_checkpoints/
+__pycache__/
+.env
+*.pyc
+# os
+.DS_Store
+Thumbs.db
