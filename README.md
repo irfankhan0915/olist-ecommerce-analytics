@@ -2,7 +2,7 @@
 
 I analysed the public Olist marketplace data (Brazil, 2016 to 2018) using PostgreSQL, Python and Power BI. The data went into PostgreSQL, I cleaned and modelled it with SQL views, did the deeper analysis in Python, and built a 2-page Power BI dashboard connected directly to the database.
 
-![Page 1](images/dashboard_page1_sales_revenue.png)
+![Page 1](images/Page 1 Sales_Revenue.png)
 ![Page 2](images/dashboard_page2_customers_delivery.png)
 
 ## Business problem
